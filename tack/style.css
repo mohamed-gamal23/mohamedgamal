@@ -1,0 +1,50 @@
+.body{
+     font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.home{
+background-color: rgb(13, 13, 44);
+text-align: center;
+padding: 20px;
+color: white;
+}
+button{
+background-color: rgb(101, 4, 192);
+color: white;
+padding: 7px 26px;
+}
+.sec1{
+    float: left;
+    margin-left: 80px;
+    margin-top: 55px;
+    margin: 22px;
+}
+.sec2{
+float: right;
+margin: 20px;
+
+}
+.item1{
+    background-color: wheat;
+    padding: 20px;
+    width: 400px;
+    margin: 20px;
+    border-left: solid blueviolet;
+}
+.item2{
+    background-color: wheat;
+    padding: 20px;
+    width: 400px;
+     margin: 20px;
+}
+.item3{
+    background-color: wheat;
+    padding: 20px;
+    width: 400px;
+     margin: 20px;
+}
+.pp{
+    margin-bottom: 20px;
+}
